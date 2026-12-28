@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+# your key and the saved model list stay on your machine
+tikiapi_key.txt
+.tikiapi_key
+tikiapi_config.json
+models_cache.json
+*.tmp
+.env
+*.env
