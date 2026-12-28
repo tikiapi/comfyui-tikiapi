@@ -1,4 +1,4 @@
-<!-- cover -->
+<p align="center"><a href="https://tikiapi.com"><img src="https://raw.githubusercontent.com/tikiapi/comfyui-tikiapi/main/.github/assets/banner-light.webp" alt="TikiAPI nodes for ComfyUI: cheaper video generation" width="100%"></a></p>
 
 # TikiAPI for ComfyUI
 

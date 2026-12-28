@@ -20,8 +20,8 @@ Homepage = "https://tikiapi.com"
 [tool.comfy]
 PublisherId = "tikiapi"
 DisplayName = "TikiAPI: Video and Image Generation"
-Icon = "https://cdn.tikiapi.com/TODO-comfyui-icon.png"  # TODO: square, at most 400x400
-Banner = ""  # TODO: 21:9 banner on cdn.tikiapi.com
+Icon = "https://raw.githubusercontent.com/tikiapi/comfyui-tikiapi/main/.github/assets/icon.png"
+Banner = "https://raw.githubusercontent.com/tikiapi/comfyui-tikiapi/main/.github/assets/banner-registry.png"
 requires-comfyui = ">=0.3.50"
 
 [tool.pytest.ini_options]
